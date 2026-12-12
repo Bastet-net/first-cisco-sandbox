@@ -1,4 +1,5 @@
 from device import device
+from netmiko import ConnectHandler
 
 with ConnectHandler(**device) as net_connect:
     output=net_connect.send_command("show running-config")
